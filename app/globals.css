@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  @apply text-gray-900 dark:text-gray-100;
+  background: radial-gradient(circle at 15% 20%, rgba(59, 130, 246, 0.12), transparent 40%),
+    radial-gradient(circle at 90% 0%, rgba(99, 102, 241, 0.14), transparent 32%),
+    linear-gradient(135deg, #f8fafc 0%, #eef2ff 35%, #e2e8f0 100%);
+}
+
+html.dark body {
+  background: radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.12), transparent 35%),
+    radial-gradient(circle at 80% 0%, rgba(99, 102, 241, 0.18), transparent 30%),
+    linear-gradient(135deg, #0b1224 0%, #0d162c 35%, #0f172a 100%);
+}
+
+a {
+  @apply text-blue-500 dark:text-blue-300 no-underline;
+}
+
+button:disabled {
+  @apply opacity-60 cursor-not-allowed;
+}
+
+.glass-panel {
+  @apply rounded-2xl border border-slate-200/80 dark:border-white/10 bg-white/85 dark:bg-white/5 p-6 shadow-2xl shadow-blue-500/5 backdrop-blur-lg;
+}
+
+.input-modern {
+  @apply w-full rounded-xl border border-slate-200 dark:border-slate-800/70 bg-white dark:bg-slate-900/60 px-4 py-3 shadow-inner shadow-slate-900/10 dark:shadow-black/30 focus:ring-2 focus:ring-blue-500/70 focus:border-blue-500 transition outline-none text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500;
+}
+
+.pill-button {
+  @apply rounded-full px-4 py-2 border border-slate-200 dark:border-slate-700/70 bg-white dark:bg-slate-900/40 shadow-sm shadow-black/10 hover:border-blue-500/70 hover:text-blue-500 dark:hover:text-blue-300 transition;
+}
+
+.primary-cta {
+  @apply rounded-xl bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-500 px-5 py-3 text-white font-semibold shadow-lg shadow-blue-500/30 hover:brightness-110 transition;
+}
